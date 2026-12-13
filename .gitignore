@@ -142,6 +142,8 @@ celerybeat.pid
 .env
 .envrc
 .venv
+.venv-flink
+.venv-spark
 env/
 venv/
 ENV/
@@ -265,3 +267,6 @@ logs/
 # end dbt Cloud content
 dbt_internal_packages/
 >>>>>>> syed9953-patch-1
+
+spark-4.3.0-bin-hadoop3.tgz
+spark-4.3.0-bin-hadoop3/
